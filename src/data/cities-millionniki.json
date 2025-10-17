@@ -1,0 +1,657 @@
+{
+  "meta": {
+    "version": "1.0",
+    "lastUpdated": "2025-01-19",
+    "currency": "RUB",
+    "referralProgram": {
+      "reward": "до 51 000 ₽",
+      "conditions": "за активного курьера, который вышел в доставку и совершил от 5 заказов",
+      "baseReferralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+      "linkAttributes": "rel=\"nofollow\" target=\"_blank\""
+    }
+  },
+  "cities": [
+    {
+      "id": 1,
+      "name": "Москва",
+      "slug": "moskva",
+      "region": "Московская область",
+      "population": 12600000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 432,
+            "perDay": 4320,
+            "perMonth": 90720,
+            "maxPerMonth": 160700
+          },
+          "type": "пешие и велокурьеры",
+          "requirements": {
+            "age": "от 18 лет",
+            "documents": ["Паспорт РФ", "Медицинская книжка (1500-2000₽)"],
+            "phone": "Android 7.0+ или iPhone",
+            "transport": "не требуется",
+            "experience": "не требуется"
+          }
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 830,
+            "perDay": 8297,
+            "perMonth": 174242,
+            "maxPerMonth": 308660
+          },
+          "type": "автокурьеры",
+          "requirements": {
+            "age": "от 18 лет",
+            "documents": ["Паспорт РФ", "Водительское удостоверение"],
+            "phone": "Android 7.0+ или iPhone",
+            "transport": "личный автомобиль",
+            "experience": "не требуется"
+          }
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 432,
+            "perDay": 4320,
+            "perMonth": 90720,
+            "maxPerMonth": 160700
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["zelenograd", "balashiha", "himki", "mytishchi", "korolev"],
+      "similarIncomeCities": ["sankt-peterburg", "sochi", "krasnogorsk"]
+    },
+    {
+      "id": 2,
+      "name": "Санкт-Петербург",
+      "slug": "sankt-peterburg",
+      "region": "Ленинградская область",
+      "population": 5600000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 491,
+            "perDay": 4910,
+            "perMonth": 103110,
+            "maxPerMonth": 182650
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 672,
+            "perDay": 6717,
+            "perMonth": 141060,
+            "maxPerMonth": 249880
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 491,
+            "perDay": 4910,
+            "perMonth": 103110,
+            "maxPerMonth": 182650
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["kolpino", "pushkin", "vyborg"],
+      "similarIncomeCities": ["moskva", "sochi", "vladivostok"]
+    },
+    {
+      "id": 3,
+      "name": "Новосибирск",
+      "slug": "novosibirsk",
+      "region": "Новосибирская область",
+      "population": 1620000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 310,
+            "perDay": 3103,
+            "perMonth": 65153,
+            "maxPerMonth": 115410
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 570,
+            "perDay": 5704,
+            "perMonth": 119780,
+            "maxPerMonth": 212180
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 310,
+            "perDay": 3103,
+            "perMonth": 65153,
+            "maxPerMonth": 115410
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["berdsk"],
+      "similarIncomeCities": ["omsk", "krasnoyarsk", "tomsk"]
+    },
+    {
+      "id": 4,
+      "name": "Екатеринбург",
+      "slug": "ekaterinburg",
+      "region": "Свердловская область",
+      "population": 1500000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 251,
+            "perDay": 2506,
+            "perMonth": 52627,
+            "maxPerMonth": 93220
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 588,
+            "perDay": 5880,
+            "perMonth": 123486,
+            "maxPerMonth": 218750
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 251,
+            "perDay": 2506,
+            "perMonth": 52627,
+            "maxPerMonth": 93220
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["nizhniy-tagil"],
+      "similarIncomeCities": ["chelyabinsk", "perm", "ufa"]
+    },
+    {
+      "id": 5,
+      "name": "Казань",
+      "slug": "kazan",
+      "region": "Республика Татарстан",
+      "population": 1260000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 379,
+            "perDay": 3795,
+            "perMonth": 79685,
+            "maxPerMonth": 141160
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 588,
+            "perDay": 5881,
+            "perMonth": 123495,
+            "maxPerMonth": 218760
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 379,
+            "perDay": 3795,
+            "perMonth": 79685,
+            "maxPerMonth": 141160
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["naberezhnye-chelny", "almetevsk"],
+      "similarIncomeCities": ["ufa", "samara", "perm"]
+    },
+    {
+      "id": 6,
+      "name": "Нижний Новгород",
+      "slug": "nizhniy-novgorod",
+      "region": "Нижегородская область",
+      "population": 1230000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 257,
+            "perDay": 2566,
+            "perMonth": 53882,
+            "maxPerMonth": 95450
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 677,
+            "perDay": 6766,
+            "perMonth": 142081,
+            "maxPerMonth": 251690
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 257,
+            "perDay": 2566,
+            "perMonth": 53882,
+            "maxPerMonth": 95450
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["dzerzhinsk"],
+      "similarIncomeCities": ["voronezh", "samara"]
+    },
+    {
+      "id": 7,
+      "name": "Челябинск",
+      "slug": "chelyabinsk",
+      "region": "Челябинская область",
+      "population": 1200000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 299,
+            "perDay": 2986,
+            "perMonth": 62707,
+            "maxPerMonth": 111080
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 557,
+            "perDay": 5573,
+            "perMonth": 117033,
+            "maxPerMonth": 207320
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 299,
+            "perDay": 2986,
+            "perMonth": 62707,
+            "maxPerMonth": 111080
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["magnitogorsk"],
+      "similarIncomeCities": ["ekaterinburg", "ufa", "perm"]
+    },
+    {
+      "id": 8,
+      "name": "Самара",
+      "slug": "samara",
+      "region": "Самарская область",
+      "population": 1140000,
+      "hasLavka": false,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 365,
+            "perDay": 3649,
+            "perMonth": 76637,
+            "maxPerMonth": 135760
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 579,
+            "perDay": 5794,
+            "perMonth": 121677,
+            "maxPerMonth": 215540
+          },
+          "type": "автокурьеры"
+        }
+      },
+      "nearestCities": ["tolyatti"],
+      "similarIncomeCities": ["kazan", "ufa", "saratov"]
+    },
+    {
+      "id": 9,
+      "name": "Омск",
+      "slug": "omsk",
+      "region": "Омская область",
+      "population": 1130000,
+      "hasLavka": false,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 252,
+            "perDay": 2521,
+            "perMonth": 52932,
+            "maxPerMonth": 93770
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 518,
+            "perDay": 5176,
+            "perMonth": 108705,
+            "maxPerMonth": 192560
+          },
+          "type": "автокурьеры"
+        }
+      },
+      "nearestCities": [],
+      "similarIncomeCities": ["novosibirsk", "krasnoyarsk", "barnaul"]
+    },
+    {
+      "id": 10,
+      "name": "Ростов-на-Дону",
+      "slug": "rostov-na-donu",
+      "region": "Ростовская область",
+      "population": 1140000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 470,
+            "perDay": 4701,
+            "perMonth": 98715,
+            "maxPerMonth": 174870
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 602,
+            "perDay": 6023,
+            "perMonth": 126475,
+            "maxPerMonth": 224040
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 470,
+            "perDay": 4701,
+            "perMonth": 98715,
+            "maxPerMonth": 174870
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": ["bataysk", "taganrog", "novocherkassk"],
+      "similarIncomeCities": ["krasnodar", "voronezh"]
+    },
+    {
+      "id": 11,
+      "name": "Уфа",
+      "slug": "ufa",
+      "region": "Республика Башкортостан",
+      "population": 1130000,
+      "hasLavka": false,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 305,
+            "perDay": 3047,
+            "perMonth": 63985,
+            "maxPerMonth": 113340
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 527,
+            "perDay": 5267,
+            "perMonth": 110600,
+            "maxPerMonth": 195920
+          },
+          "type": "автокурьеры"
+        }
+      },
+      "nearestCities": ["sterlitamak", "neftekamsk"],
+      "similarIncomeCities": ["kazan", "samara", "perm"]
+    },
+    {
+      "id": 12,
+      "name": "Красноярск",
+      "slug": "krasnoyarsk",
+      "region": "Красноярский край",
+      "population": 1100000,
+      "hasLavka": false,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 277,
+            "perDay": 2772,
+            "perMonth": 58206,
+            "maxPerMonth": 103110
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 589,
+            "perDay": 5892,
+            "perMonth": 123724,
+            "maxPerMonth": 219170
+          },
+          "type": "автокурьеры"
+        }
+      },
+      "nearestCities": [],
+      "similarIncomeCities": ["novosibirsk", "irkutsk", "omsk"]
+    },
+    {
+      "id": 13,
+      "name": "Пермь",
+      "slug": "perm",
+      "region": "Пермский край",
+      "population": 1050000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 285,
+            "perDay": 2855,
+            "perMonth": 59953,
+            "maxPerMonth": 106200
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 536,
+            "perDay": 5359,
+            "perMonth": 112546,
+            "maxPerMonth": 199370
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 285,
+            "perDay": 2855,
+            "perMonth": 59953,
+            "maxPerMonth": 106200
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": [],
+      "similarIncomeCities": ["ufa", "ekaterinburg", "chelyabinsk"]
+    },
+    {
+      "id": 14,
+      "name": "Воронеж",
+      "slug": "voronezh",
+      "region": "Воронежская область",
+      "population": 1050000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 522,
+            "perDay": 5218,
+            "perMonth": 109586,
+            "maxPerMonth": 194120
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 592,
+            "perDay": 5923,
+            "perMonth": 124378,
+            "maxPerMonth": 220330
+          },
+          "type": "автокурьеры"
+        },
+        "lavka": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 522,
+            "perDay": 5218,
+            "perMonth": 109586,
+            "maxPerMonth": 194120
+          },
+          "type": "курьеры Яндекс.Лавка"
+        }
+      },
+      "nearestCities": [],
+      "similarIncomeCities": ["rostov-na-donu", "krasnodar", "nizhniy-novgorod"]
+    },
+    {
+      "id": 15,
+      "name": "Волгоград",
+      "slug": "volgograd",
+      "region": "Волгоградская область",
+      "population": 1000000,
+      "hasLavka": false,
+      "vacancies": {
+        "kurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 221,
+            "perDay": 2208,
+            "perMonth": 46369,
+            "maxPerMonth": 82140
+          },
+          "type": "пешие и велокурьеры"
+        },
+        "avtokurier": {
+          "active": true,
+          "referralLink": "https://trk.ppdu.ru/click?uid=262497&oid=31ba9c13-4847-41f9-bc4a-1f4a1fbced43&erid=Kra23uVC3",
+          "income": {
+            "perHour": 482,
+            "perDay": 4818,
+            "perMonth": 101178,
+            "maxPerMonth": 179230
+          },
+          "type": "автокурьеры"
+        }
+      },
+      "nearestCities": ["volzhskiy"],
+      "similarIncomeCities": ["saratov", "astrakhan"]
+    },
+    {
+      "id": 16,
+      "name": "Краснодар",
+      "slug": "krasnodar",
+      "region": "Краснодарский край",
+      "population": 1000000,
+      "hasLavka": true,
+      "vacancies": {
+        "kurier": {
+          "active
