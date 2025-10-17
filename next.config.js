@@ -12,8 +12,8 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
-  basePath: process.env.NODE_ENV === 'production' ? '/yandex-couriers-platform' : '',
-  assetPrefix: process.env.NODE_ENV === 'production' ? '/yandex-couriers-platform/' : '',
+  basePath: process.env.NODE_ENV === 'production' ? '/rabotay-ryadom-s-domom' : '',
+  assetPrefix: process.env.NODE_ENV === 'production' ? '/rabotay-ryadom-s-domom/' : '',
 };
 
 module.exports = nextConfig;
